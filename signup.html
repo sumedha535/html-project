@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup</title>
+  </head>
+  <body>
+    <form action="./succesful.html">
+      <fieldset>
+        <legend>Signup</legend>
+        <label for="name">Full Name</label><br />
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="enter your full name"
+          size="25"
+          required
+        />
+        <br />
+        <label for="email">Email</label> <br />
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="enter you email@gmail.com"
+          size="25"
+          required
+        /><br />
+        <label for="phone">Phone NUMBER</label> <br />
+        <input
+          type="tel"
+          name="phone"
+          id="phone"
+          placeholder="enter your phone Number +91"
+          size="25"
+          maxlength="12"
+          minlength="11"
+          required
+        /><br />
+        <label for="altphone">ALT Phone NUMBER</label> <br />
+        <input
+          type="tel"
+          name="altphone"
+          id="altphone"
+          placeholder="enter your phone Number +91"
+          size="25"
+          maxlength="12"
+          minlength="11"
+        /><br />
+        <label for="collage">Enter your Collage</label><br>
+        <input type="text" list="nagpurEngineeringColleges" placeholder="enter your collage name" size="25" required><br>
+        <label for="branch">Enter your stream /Branch / Deartment</label><br>
+        <input type="text" size="25" required><br>
+
+
+
+        <input type="submit" value="Submit" />
+        <input type="reset" value="Clear" />
+      </fieldset>
+      <datalist id="nagpurEngineeringColleges">
+        <option value="Yeshwantrao Chavan College of Engineering"></option>
+        <option value="G H Raisoni College of Engineering"></option>
+        <option
+          value="Ramdeobaba College of Engineering and Management"
+        ></option>
+        <option value="Priyadarshini College of Engineering"></option>
+        <option
+          value="Kavikulguru Institute of Technology and Science"
+        ></option>
+        <option value="Anjuman College of Engineering and Technology"></option>
+        <option value="JD College of Engineering and Management"></option>
+        <option
+          value="Tulsiramji Gaikwad-Patil College of Engineering"
+        ></option>
+      </datalist>
+    </form>
+
+  </body>
+</html>
